@@ -1,6 +1,6 @@
-# 🏠 House Price Prediction Using Linear Regression
+#   House Price Prediction Using Linear Regression
 
-## 📌 Project Overview
+##   Project Overview
 
 This project is a Machine Learning application that predicts house prices using the California Housing Dataset. A Linear Regression model was trained to estimate house prices based on various housing features.
 
@@ -8,7 +8,7 @@ A user-friendly web interface was also developed using Streamlit, allowing users
 
 ---
 
-## 🚀 Features
+##   Features
 
 - Load California Housing Dataset
 - Data Preprocessing
@@ -23,7 +23,7 @@ A user-friendly web interface was also developed using Streamlit, allowing users
 
 ---
 
-## 🛠️ Technologies Used
+##   Technologies Used
 
 - Python 3.13
 - Pandas
@@ -36,7 +36,7 @@ A user-friendly web interface was also developed using Streamlit, allowing users
 
 ---
 
-## 📂 Project Structure
+##   Project Structure
 
 ```
 Task1_LinearRegression/
@@ -49,7 +49,7 @@ Task1_LinearRegression/
 
 ---
 
-## 📊 Dataset
+##   Dataset
 
 The project uses the California Housing Dataset available in Scikit-learn.
 
@@ -70,7 +70,7 @@ Target:
 
 ---
 
-## 🤖 Machine Learning Model
+##   Machine Learning Model
 
 Algorithm Used:
 
@@ -90,7 +90,7 @@ R²  Score: 0.575787706032451
 
 ---
 
-## 💻 Streamlit Interface
+##   Streamlit Interface
 
 The project includes a simple Streamlit-based web application.
 
@@ -102,7 +102,7 @@ Users can:
 
 ---
 
-## ▶️ How to Run
+##   How to Run
 
 Clone the repository
 
@@ -124,7 +124,7 @@ streamlit run app.py
 
 ---
 
-## 📸 Screenshots
+##   Screenshots
 
 - Dataset Preview
 - Correlation Heatmap
@@ -137,7 +137,7 @@ streamlit run app.py
 
 ---
 
-## 📈 Future Improvements
+##   Future Improvements
 
 - Improve prediction accuracy
 - Hyperparameter tuning
@@ -147,7 +147,7 @@ streamlit run app.py
 
 ---
 
-## 👩‍💻 Author
+##   Author
 
 **Umra Jahan**
 
